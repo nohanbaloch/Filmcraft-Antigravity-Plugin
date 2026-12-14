@@ -1,0 +1,12 @@
+{
+  "name": "filmcraft",
+  "displayName": "Filmcraft",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "description": "Screenwriting and film pre-production suite for Antigravity: story bibles, Fountain scripts, shot lists, storyboard prompts, stripboards, and call sheets.",
+  "suggestedPrompts": [
+    "Create a new short film project in Filmcraft and set up its story bible",
+    "Draft a Fountain scene and break it down into a camera shot list",
+    "Generate a shooting stripboard and Day 1 call sheet for my Filmcraft project"
+  ]
+}

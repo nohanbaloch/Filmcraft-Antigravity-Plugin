@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filmcraft": {
+      "command": "node",
+      "args": ["server/build/index.js"]
+    }
+  }
+}
