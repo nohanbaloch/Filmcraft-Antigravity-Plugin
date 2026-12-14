@@ -1,6 +1,6 @@
-# Filmcraft Antigravity Plugin
+# Artcraft FilmCraft Antigravity Plugin
 
-Self-contained Antigravity plugin bundle for screenwriting, film pre-production, and previs/video editing workflows. It pairs a TypeScript MCP server (`server/`) with 8 specialized workflow skills (`skills/`).
+Self-contained Antigravity plugin bundle for **Artcraft FilmCraft**, covering screenwriting, film pre-production, and previs/video editing workflows with `filmcraft-editor`. It pairs a TypeScript MCP server (`server/`) with 8 specialized workflow skills (`skills/`).
 
 ## Repository Structure
 
